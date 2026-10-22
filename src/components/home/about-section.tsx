@@ -24,14 +24,14 @@ export function AboutSection() {
           <div className="flex-1 space-y-5">
             <AnimatedSlice inView delay={0.12}>
               <p className="font-sans text-muted-foreground leading-relaxed">
-                I came to engineering through finance — four and a half years at
-                a garment manufacturer, most recently as <H>Assistant Accountant</H>{" "}
-                handling production, sales, and cost reporting. Alongside that,
-                I've been building web applications since April 2021, and today I
-                work across the entire stack — from pixel-perfect frontends in{" "}
-                <H>React</H> and <H>Next.js</H> to backend APIs with{" "}
-                <H>Node.js</H> and <H>NestJS</H>, backed by <H>PostgreSQL</H>{" "}
-                and MongoDB.
+                I came to engineering through finance — over five years at a
+                garment manufacturer, most recently as{" "}
+                <H>Assistant Accountant</H> handling production, sales, and cost
+                reporting. Alongside that, I've been building web applications
+                since April 2021, and today I work across the entire stack —
+                from pixel-perfect frontends in <H>React</H> and <H>Next.js</H>{" "}
+                to backend APIs with <H>Node.js</H> and <H>NestJS</H>, backed by{" "}
+                <H>PostgreSQL</H> and MongoDB.
               </p>
             </AnimatedSlice>
 

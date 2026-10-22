@@ -1,5 +1,6 @@
+import { AccountsDeskPhoto } from "@/components/accounts-desk-photo";
 import { AnimatedSlice } from "@/components/animated-slice";
-import { experiences } from "@/utils/constants";
+import { ExperienceTimeline } from "@/components/experience-timeline";
 
 export function WorkExperienceSection() {
   return (
@@ -16,66 +17,16 @@ export function WorkExperienceSection() {
           </h2>
         </AnimatedSlice>
 
-        <div className="relative">
-          <div className="absolute left-0 top-0 bottom-0 w-px bg-gradient-to-b from-teal/60 via-teal/20 to-transparent" />
+        <div className="flex flex-col lg:flex-row-reverse gap-12 lg:gap-16 items-start">
+          <AnimatedSlice
+            inView
+            delay={0.1}
+            className="w-full lg:w-64 xl:w-72 shrink-0 lg:sticky lg:top-28"
+          >
+            <AccountsDeskPhoto className="lg:w-full" />
+          </AnimatedSlice>
 
-          <div className="space-y-4">
-            {experiences?.map((exp, i) => (
-              <AnimatedSlice
-                key={`${exp.company}-${exp.period}`}
-                inView
-                delay={0.1 + i * 0.08}
-              >
-                <div className="relative pl-7 group">
-                  <div className="absolute left-0 top-2 -translate-x-1/2 w-2.5 h-2.5 rounded-full border-2 border-teal bg-background group-hover:bg-teal transition-colors duration-300" />
-
-                  <div className="rounded-xl border border-border bg-muted/20 px-5 py-4 hover:border-teal/30 hover:bg-muted/30 transition-all duration-300">
-                    <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-0.5 mb-1">
-                      <div className="flex items-center gap-2 flex-wrap">
-                        <h3 className="font-title text-base font-black text-foreground">
-                          {exp.role}
-                        </h3>
-                        {exp.company && (
-                          <>
-                            <span className="text-muted-foreground font-sans text-xs">
-                              at
-                            </span>
-                            <span className="text-teal font-sans text-sm font-semibold">
-                              {exp.company}
-                            </span>
-                          </>
-                        )}
-                      </div>
-                      <div className="flex items-center gap-2 sm:flex-col sm:items-end sm:gap-0.5">
-                        <span className="font-sans text-xs text-muted-foreground whitespace-nowrap">
-                          {exp.period}
-                        </span>
-                        <span className="font-sans text-xs text-muted-foreground/70">
-                          {exp.location}
-                        </span>
-                      </div>
-                    </div>
-
-                    <p className="font-sans text-xs text-muted-foreground leading-relaxed mt-1.5 mb-2">
-                      {exp.description}
-                    </p>
-
-                    <div className="flex flex-wrap gap-1.5">
-                      {exp.highlights.map((point) => (
-                        <span
-                          key={point}
-                          className="inline-flex items-center gap-1 font-sans text-xs font-medium text-teal bg-teal/10 border border-teal/20 rounded-full px-2.5 py-0.5"
-                        >
-                          <span className="w-1 h-1 rounded-full bg-teal" />
-                          {point}
-                        </span>
-                      ))}
-                    </div>
-                  </div>
-                </div>
-              </AnimatedSlice>
-            ))}
-          </div>
+          <ExperienceTimeline className="flex-1 min-w-0 w-full" />
         </div>
       </div>
     </section>

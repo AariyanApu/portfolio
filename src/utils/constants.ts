@@ -124,7 +124,11 @@ export const projects = [
     period: "",
     description:
       "Location-based food ordering platform for Bangladesh. Users browse restaurants and meals by area, place orders in seconds, and receive real-time push notifications at every step of delivery.",
-    highlights: ["Location-based Orders", "Push Notifications", "Real-time Tracking"],
+    highlights: [
+      "Location-based Orders",
+      "Push Notifications",
+      "Real-time Tracking",
+    ],
     tags: ["Next.js"],
     image: "/projects/ahar.webp",
     featured: false,
@@ -135,7 +139,12 @@ export const projects = [
     period: "",
     description:
       "A native Android radio app for Bangla music and talk stations. Background playback, song requests, real-time feedback, and Google login — paired with a Next.js marketing site.",
-    highlights: ["Background Playback", "Song Requests", "Google Login", "Play Store"],
+    highlights: [
+      "Background Playback",
+      "Song Requests",
+      "Google Login",
+      "Play Store",
+    ],
     tags: ["React Native", "NestJS", "Next.js"],
     image: "/projects/mellow-bangla.webp",
     featured: false,
@@ -194,7 +203,14 @@ export const techStack = [
   },
   {
     category: "DevOps & Infra",
-    items: ["Docker", "Linux", "Nginx", "Cloudflare", "GitHub Actions", "Vercel"],
+    items: [
+      "Docker",
+      "Linux",
+      "Nginx",
+      "Cloudflare",
+      "GitHub Actions",
+      "Vercel",
+    ],
   },
   {
     category: "Tools",
@@ -397,7 +413,8 @@ export const books = [
     author: "Stephen Hawking",
     year: "1988",
     genre: "Science / Physics",
-    goodreads: "https://www.goodreads.com/book/show/3869.A_Brief_History_of_Time",
+    goodreads:
+      "https://www.goodreads.com/book/show/3869.A_Brief_History_of_Time",
     rating: "4.3",
     description:
       "Hawking's landmark work on cosmology — covering the Big Bang, black holes, and the quest for a unified theory of everything.",
@@ -489,7 +506,11 @@ export const experiences = [
     location: "Ashulia, Dhaka, Bangladesh",
     description:
       "Collected and compiled production, order and delivery data for daily and monthly management reports at a garment and apparel manufacturer. Moved to the finance department as Assistant Accountant in February 2022.",
-    highlights: ["Production & order data", "Daily/monthly MIS reports", "Promoted to Finance"],
+    highlights: [
+      "Production & order data",
+      "Daily/monthly MIS reports",
+      "Promoted to Finance",
+    ],
   },
   {
     role: "Web Application Developer (Self-Employed)",
@@ -511,7 +532,11 @@ export const experiences = [
     location: "Barishal, Bangladesh",
     description:
       "Provided technical support for all IT infrastructure across the organization. Implemented IT policies and digital communication workflows for NGO operations, and managed the organization's digital presence and social media outreach.",
-    highlights: ["Org-wide IT support", "IT policy & workflows", "Digital presence & outreach"],
+    highlights: [
+      "Org-wide IT support",
+      "IT policy & workflows",
+      "Digital presence & outreach",
+    ],
   },
   // {
   //   role: "Career Break — Job Search After Graduation",
@@ -560,7 +585,7 @@ export const profile = {
   tagline: "I turn ideas into products people actually use",
   shortBio:
     "Aariyan Apu is a full stack web developer from Barishal, Bangladesh, building web and mobile apps with Next.js, React, TypeScript, Node.js, NestJS, PostgreSQL and React Native.",
-  bio: "Aariyan Apu is a full stack web developer from Barishal, Bangladesh. Aariyan builds production web and mobile applications with Next.js, React, TypeScript, Tailwind CSS, Node.js, NestJS, Express, PostgreSQL, MongoDB and React Native, and deploys them with Docker, Linux, Nginx, Cloudflare and Vercel. Since April 2021 Aariyan has shipped e-commerce stores, news portals, NGO websites and community platforms for clients in Bangladesh, including First Aid Surgical, NonstopGG, Daily Bangladesh Time, GBDC, TPDO, Ahar and the Mellow Bangla radio app. Aariyan also spent four and a half years in finance at New Green Fashion, a garment and apparel manufacturer in Ashulia, Dhaka, most recently as Assistant Accountant (Finance), holds a Bachelor of Business Administration in Finance and Banking from National University, Bangladesh, and has been admitted to the M.Sc. European Economic Studies at Otto-Friedrich-Universität Bamberg, Germany, for the 2026/27 winter semester. Aariyan is available for freelance and contract web development work.",
+  bio: "Aariyan Apu is a full stack web developer from Barishal, Bangladesh. Aariyan builds production web and mobile applications with Next.js, React, TypeScript, Tailwind CSS, Node.js, NestJS, Express, PostgreSQL, MongoDB and React Native, and deploys them with Docker, Linux, Nginx, Cloudflare and Vercel. Since April 2021 Aariyan has shipped e-commerce stores, news portals, NGO websites and community platforms for clients in Bangladesh, including First Aid Surgical, NonstopGG, Daily Bangladesh Time, GBDC, TPDO, Ahar and the Mellow Bangla radio app. Aariyan also spent over five years at New Green Fashion, a garment and apparel manufacturer in Ashulia, Dhaka, starting as an MIS intern and most recently as Assistant Accountant (Finance), holds a Bachelor of Business Administration in Finance and Banking from National University, Bangladesh, and has been admitted to the M.Sc. European Economic Studies at Otto-Friedrich-Universität Bamberg, Germany, for the 2026/27 winter semester. Aariyan is available for freelance and contract web development work.",
   disambiguation:
     "Aariyan Apu, the full stack web developer from Barishal, Bangladesh (aariyan.info, GitHub @AariyanApu). Not to be confused with other people or works named Apu.",
   email: "hello@aariyan.info",
@@ -720,7 +745,7 @@ export const faqs = [
   },
   {
     q: "What does Aariyan Apu do?",
-    a: "Full stack web development: Next.js and React frontends, Node.js, NestJS and Express APIs, PostgreSQL and MongoDB databases, React Native mobile apps, e-commerce with payment and courier integrations, PWAs, and deployment on Docker, Linux, Vercel and Cloudflare. Aariyan also has a finance background: four and a half years at New Green Fashion, a garment manufacturer, most recently as Assistant Accountant (Finance) handling production, sales and cost reporting.",
+    a: "Full stack web development: Next.js and React frontends, Node.js, NestJS and Express APIs, PostgreSQL and MongoDB databases, React Native mobile apps, e-commerce with payment and courier integrations, PWAs, and deployment on Docker, Linux, Vercel and Cloudflare. Aariyan also has a finance background: over five years at New Green Fashion, a garment manufacturer, most recently as Assistant Accountant (Finance) handling production, sales and cost reporting.",
   },
   {
     q: "Which projects has Aariyan Apu built?",
