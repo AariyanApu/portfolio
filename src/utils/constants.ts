@@ -500,7 +500,7 @@ export const experiences = [
     ],
   },
   {
-    role: "Intern, MIS Department",
+    role: "Trainee Executive, MIS Department",
     company: "New Green Fashion",
     period: "1 May 2021 — 31 Jan 2022",
     location: "Ashulia, Dhaka, Bangladesh",
@@ -585,7 +585,7 @@ export const profile = {
   tagline: "I turn ideas into products people actually use",
   shortBio:
     "Aariyan Apu is a full stack web developer from Barishal, Bangladesh, building web and mobile apps with Next.js, React, TypeScript, Node.js, NestJS, PostgreSQL and React Native.",
-  bio: "Aariyan Apu is a full stack web developer from Barishal, Bangladesh. Aariyan builds production web and mobile applications with Next.js, React, TypeScript, Tailwind CSS, Node.js, NestJS, Express, PostgreSQL, MongoDB and React Native, and deploys them with Docker, Linux, Nginx, Cloudflare and Vercel. Since April 2021 Aariyan has shipped e-commerce stores, news portals, NGO websites and community platforms for clients in Bangladesh, including First Aid Surgical, NonstopGG, Daily Bangladesh Time, GBDC, TPDO, Ahar and the Mellow Bangla radio app. Aariyan also spent over five years at New Green Fashion, a garment and apparel manufacturer in Ashulia, Dhaka, starting as an MIS intern and most recently as Assistant Accountant (Finance), holds a Bachelor of Business Administration in Finance and Banking from National University, Bangladesh, and has been admitted to the M.Sc. European Economic Studies at Otto-Friedrich-Universität Bamberg, Germany, for the 2026/27 winter semester. Aariyan is available for freelance and contract web development work.",
+  bio: "Aariyan Apu is a full stack web developer from Barishal, Bangladesh. Aariyan builds production web and mobile applications with Next.js, React, TypeScript, Tailwind CSS, Node.js, NestJS, Express, PostgreSQL, MongoDB and React Native, and deploys them with Docker, Linux, Nginx, Cloudflare and Vercel. Since April 2021 Aariyan has shipped e-commerce stores, news portals, NGO websites and community platforms for clients in Bangladesh, including First Aid Surgical, NonstopGG, Daily Bangladesh Time, GBDC, TPDO, Ahar and the Mellow Bangla radio app. Aariyan also spent over five years at New Green Fashion, a garment and apparel manufacturer in Ashulia, Dhaka, starting as a Trainee Executive in the MIS Department and most recently as Assistant Accountant (Finance), holds a Bachelor of Business Administration in Finance and Banking from National University, Bangladesh, and has been admitted to the M.Sc. European Economic Studies at Otto-Friedrich-Universität Bamberg, Germany, for the 2026/27 winter semester. Aariyan is available for freelance and contract web development work.",
   disambiguation:
     "Aariyan Apu, the full stack web developer from Barishal, Bangladesh (aariyan.info, GitHub @AariyanApu). Not to be confused with other people or works named Apu.",
   email: "hello@aariyan.info",

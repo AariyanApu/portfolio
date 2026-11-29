@@ -10,7 +10,7 @@ export function AccountsDeskPhoto({ className }: { className?: string }) {
         <div className="relative rounded-2xl overflow-hidden border border-border shadow-xl">
           <Image
             src="/asset/accounts-desk.jpg"
-            alt="Aariyan Apu at the accounts desk of New Green Fashion in Ashulia, Dhaka, with the MIS internship recognition award"
+            alt="Aariyan Apu at the accounts desk of New Green Fashion in Ashulia, Dhaka, with the MIS Department trainee recognition award"
             width={1140}
             height={1506}
             sizes="(min-width: 640px) 288px, 256px"
@@ -22,7 +22,7 @@ export function AccountsDeskPhoto({ className }: { className?: string }) {
       <figcaption className="mt-6 font-sans text-xs text-muted-foreground leading-relaxed">
         My desk in the{" "}
         <span className="text-teal font-semibold">accounts department</span> at
-        New Green Fashion, Ashulia — over five years, from MIS intern to
+        New Green Fashion, Ashulia — over five years, from MIS Trainee Executive to
         Assistant Accountant.
       </figcaption>
     </figure>
